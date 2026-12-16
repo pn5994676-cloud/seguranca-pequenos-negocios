@@ -90,3 +90,5 @@ Num site de pequeno negócio — loja, clínica, escritório — é a terceira c
 ## Conclusão
 
 A sessão fechou o ciclo completo numa tarde: comportamento normal, falha demonstrada, defesa fraca reconhecida e correção na raiz comparada com o mesmo teste. É a primeira prática de aplicação web do portfólio, depois do Ciclo 1 no Metasploitable 2, e o modelo Purple aqui é legítimo porque a comparação defensiva foi praticada, não só escrita depois.
+
+> **Correção (15/12/2026, Sessão 2):** o nível High do DVWA não usa consulta parametrizada; ele apenas acrescenta `LIMIT 1` à consulta, e uma entrada com comentário (`-- -`) anula esse limite, como provado na Sessão 2 (UNION). A consulta parametrizada de verdade é o nível Impossible. A conclusão defensiva não muda: prepared statement é a correção na raiz; limite de linhas e lista fechada são remendos.

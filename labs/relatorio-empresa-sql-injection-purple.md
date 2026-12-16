@@ -36,3 +36,5 @@ A diferença entre as duas últimas linhas é o coração deste relatório: **li
 ## O que este modelo não é
 
 Não é laudo de invasão, não afirma que nenhum site específico tenha a falha e não substitui análise do sistema real. É a tradução, para linguagem de cliente, de uma falha clássica praticada em laboratório — o mesmo formato que seria usado se ela fosse encontrada num diagnóstico autorizado.
+
+> **Correção (15/12/2026, Sessão 2):** o nível High do DVWA não usa consulta parametrizada; ele apenas acrescenta `LIMIT 1` à consulta, e uma entrada com comentário (`-- -`) anula esse limite, como provado na Sessão 2 (UNION). A consulta parametrizada de verdade é o nível Impossible. A conclusão defensiva não muda: prepared statement é a correção na raiz; limite de linhas e lista fechada são remendos.
